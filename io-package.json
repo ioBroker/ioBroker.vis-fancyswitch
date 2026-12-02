@@ -1,170 +1,205 @@
 {
-    "common": {
-        "name": "vis-fancyswitch",
-        "version": "1.1.0",
-        "news": {
-            "1.1.0": {
-                "en": "Enhance handling of boolean and textual values for on/off",
-                "de": "Behandlung von Boolean und Zeichenketten als Werte für Ein/Aus verbessert",
-                "ru": "Улучшена обработка логических и текстовых значений для вкл/выкл",
-                "pt": "Melhorar o tratamento de valores booleanos e textuais para ligar/desligar",
-                "nl": "Verbeterde verwerking van booleaanse en tekstuele waarden voor aan/uit",
-                "fr": "Amélioration de la gestion des valeurs booléennes et textuelles pour marche/arrêt",
-                "it": "Migliorata la gestione dei valori booleani e testuali per on/off",
-                "es": "Mejorado el manejo de valores booleanos y textuales para encendido/apagado",
-                "pl": "Ulepszona obsługa wartości logicznych i tekstowych dla wł./wył.",
-                "uk": "Покращено обробку логічних та текстових значень для увімк./вимк.",
-                "zh-cn": "增强了开/关的布尔值和文本值处理"
-            },
-            "1.0.0": {
-                "en": "fix button Giva Labs iButton (other widgets did not work)",
-                "de": "Giva Labs iButton repariert (andere Widgets funktionierten nicht)",
-                "ru": "Исправлена кнопка Giva Labs iButton (другие виджеты не работали)",
-                "pt": "corrigir botão Giva Labs iButton (outros widgets não funcionavam)",
-                "nl": "knop Giva Labs iButton gerepareerd (andere widgets werkten niet)",
-                "fr": "correction du bouton Giva Labs iButton (les autres widgets ne fonctionnaient pas)",
-                "it": "corretto il pulsante Giva Labs iButton (gli altri widget non funzionavano)",
-                "es": "corregido el botón Giva Labs iButton (otros widgets no funcionaban)",
-                "pl": "naprawiono przycisk Giva Labs iButton (inne widżety nie działały)",
-                "uk": "виправлено кнопку Giva Labs iButton (інші віджети не працювали)",
-                "zh-cn": "修复 Giva Labs iButton 按钮（其他小部件无法工作）"
-            }
-        },
-        "titleLang": {
-            "en": "Fancy switches",
-            "de": "Schicke Schalter",
-            "ru": "Красивые переключатели",
-            "pt": "Interruptores elegantes",
-            "nl": "Chique schakelaars",
-            "fr": "Interrupteurs élégants",
-            "it": "Interruttori eleganti",
-            "es": "Interruptores elegantes",
-            "pl": "Eleganckie przełączniki",
-            "uk": "Гарні перемикачі",
-            "zh-cn": "精美开关"
-        },
-        "desc": {
-            "en": "Switch and rocker widgets for ioBroker.vis",
-            "de": "Schalter- und Wippe-Widgets für ioBroker.vis",
-            "ru": "Переключатели и клавишные выключатели для ioBroker.vis",
-            "pt": "Widgets de interruptor e basculante para ioBroker.vis",
-            "nl": "Schakelaar- en wipschakelaar-widgets voor ioBroker.vis",
-            "fr": "Widgets interrupteur et bascule pour ioBroker.vis",
-            "it": "Widget interruttore e bilanciere per ioBroker.vis",
-            "es": "Widgets de interruptor y basculante para ioBroker.vis",
-            "pl": "Widżety przełączników i klawiszy dla ioBroker.vis",
-            "uk": "Віджети вимикачів та клавіш для ioBroker.vis",
-            "zh-cn": "用于 ioBroker.vis 的开关和跷板小部件"
-        },
-        "platform": "Javascript/Node.js",
-        "loglevel": "info",
-        "icon": "fancyswitch.svg",
-        "enabled": true,
-        "mode": "none",
-        "extIcon": "https://raw.githubusercontent.com/ioBroker/ioBroker.vis-fancyswitch/master/admin/fancyswitch.svg",
-        "keywords": ["fancyswitch", "vis", "vis-2", "GUI", "graphical", "scada"],
-        "readme": "https://github.com/ioBroker/ioBroker.vis-fancyswitch/blob/master/README.md",
-        "authors": ["bluefox <dogafox@gmail.com>"],
-        "onlyWWW": true,
-        "singleton": true,
-        "type": "visualization-widgets",
-        "restartAdapters": ["vis", "vis-2"],
-        "adminUI": {
-            "config": "none"
-        },
-        "tier": 3,
-        "licenseInformation": {
-            "type": "free",
-            "license": "Apache-2.0"
-        },
-        "messages": [
-            {
-                "condition": {
-                    "operand": "and",
-                    "rules": ["!vis", "!vis-2"]
-                },
-                "title": {
-                    "en": "No vis adapter found",
-                    "de": "Kein vis-Adapter gefunden",
-                    "ru": "Адаптер vis не найден",
-                    "pt": "Nenhum adaptador vis encontrado",
-                    "nl": "Geen vis-adapter gevonden",
-                    "fr": "Aucun adaptateur vis trouvé",
-                    "it": "Nessun adattatore vis trovato",
-                    "es": "No se encontró ningún adaptador vis",
-                    "pl": "Nie znaleziono adaptera vis",
-                    "uk": "Адаптер vis не знайдено",
-                    "zh-cn": "找不到vis适配器"
-                },
-                "text": {
-                    "en": "This adapter requires the vis or vis-2 adapter to be installed and running. Install it, if you want to use this widgets.",
-                    "de": "Dieser Adapter benötigt den vis- oder vis-2-Adapter, der installiert und ausgeführt wird. Installieren Sie es, wenn Sie diese Widgets verwenden möchten.",
-                    "ru": "Этот адаптер требует установки и запуска адаптера vis или vis-2. Установите его, если хотите использовать эти виджеты.",
-                    "pt": "Este adaptador requer que o adaptador vis ou vis-2 seja instalado e executado. Instale-o, se quiser usar esses widgets.",
-                    "nl": "Deze adapter vereist dat de vis- of vis-2-adapter is geïnstalleerd en wordt uitgevoerd. Installeer het als u deze widgets wilt gebruiken.",
-                    "fr": "Cet adaptateur nécessite que l'adaptateur vis ou vis-2 soit installé et en cours d'exécution. Installez-le si vous souhaitez utiliser ces widgets.",
-                    "it": "Questo adattatore richiede che l'adattatore vis o vis-2 sia installato ed in esecuzione. Installalo se vuoi utilizzare questi widget.",
-                    "es": "Este adaptador requiere que el adaptador vis o vis-2 esté instalado y en funcionamiento. Instálalo si quieres usar estos widgets.",
-                    "pl": "Ten adapter wymaga zainstalowania i uruchomienia adaptera vis lub vis-2. Zainstaluj go, jeśli chcesz używać tych widżetów.",
-                    "uk": "Цей адаптер потребує встановлення та запуску адаптера vis або vis-2. Встановіть його, якщо хочете використовувати ці віджети.",
-                    "zh-cn": "此适配器需要安装和运行vis或vis-2适配器。如果要使用这些小部件，请安装它。"
-                },
-                "level": "info",
-                "buttons": ["ok", "cancel"]
-            },
-            {
-                "condition": {
-                    "operand": "and",
-                    "rules": ["vis-2<2.12.8"]
-                },
-                "title": {
-                    "en": "vis-2 is too old",
-                    "de": "vis-2 ist zu alt",
-                    "ru": "vis-2 слишком старый",
-                    "pt": "vis-2 é demasiado antigo",
-                    "nl": "vis-2 is te oud",
-                    "fr": "vis-2 est trop ancien",
-                    "it": "vis-2 è troppo vecchio",
-                    "es": "vis-2 es demasiado antiguo",
-                    "pl": "vis-2 jest zbyt stary",
-                    "uk": "vis-2 застарий",
-                    "zh-cn": "vis-2 版本过旧"
-                },
-                "text": {
-                    "en": "The React widgets require vis-2 2.12.8 or newer. With an older vis-2 the widgets of vis-1 are used.",
-                    "de": "Die React-Widgets benötigen vis-2 2.12.8 oder neuer. Mit einem älteren vis-2 werden die Widgets von vis-1 verwendet.",
-                    "ru": "React-виджеты требуют vis-2 2.12.8 или новее. Со старым vis-2 используются виджеты vis-1.",
-                    "pt": "Os widgets React requerem vis-2 2.12.8 ou mais recente. Com um vis-2 mais antigo são usados os widgets do vis-1.",
-                    "nl": "De React-widgets vereisen vis-2 2.12.8 of nieuwer. Met een oudere vis-2 worden de vis-1-widgets gebruikt.",
-                    "fr": "Les widgets React nécessitent vis-2 2.12.8 ou plus récent. Avec un vis-2 plus ancien, les widgets de vis-1 sont utilisés.",
-                    "it": "I widget React richiedono vis-2 2.12.8 o successivo. Con un vis-2 più vecchio vengono usati i widget di vis-1.",
-                    "es": "Los widgets de React requieren vis-2 2.12.8 o superior. Con un vis-2 más antiguo se usan los widgets de vis-1.",
-                    "pl": "Widgety React wymagają vis-2 2.12.8 lub nowszego. Ze starszym vis-2 używane są widgety vis-1.",
-                    "uk": "React-віджети потребують vis-2 2.12.8 або новіше. Зі старішим vis-2 використовуються віджети vis-1.",
-                    "zh-cn": "React 小部件需要 vis-2 2.12.8 或更高版本。使用较旧的 vis-2 时将使用 vis-1 的小部件。"
-                },
-                "level": "warn",
-                "buttons": ["ok"]
-            }
-        ],
-        "visWidgets": {
-            "visFancySwitch": {
-                "i18n": "component",
-                "name": "visFancySwitch",
-                "url": "vis-2-widgets-fancyswitch/customWidgets.js",
-                "bundlerType": "module",
-                "components": [
-                    "FancySwitch1",
-                    "FancySwitch2",
-                    "FancyDarkAnAus",
-                    "FancyDarkAnAusRev",
-                    "FancyDarkAnAusWippe",
-                    "FancyGivaIButton",
-                    "FancyToggleswitch"
-                ]
-            }
-        }
+  "common": {
+    "name": "vis-fancyswitch",
+    "version": "1.2.0",
+    "news": {
+      "1.2.0": {
+        "en": "* All widgets were ported to vis-2 as React widgets, without jQuery, jQuery UI or the iButton plug-in\n* All images are SVG now and are generated from one source, so the switches stay sharp at any size\n* The labels of the switches (`OFF`/`ON`, `AUS`/`EIN`) can be changed - they used to be part of the image\n* The switches move when they switch: the sliders slide over with knob and labels together, like a real\n  sliding switch, and the rockers tip over through their middle position\n* A boolean state is recognized as \"on\" again when \"True value\" is left at its default of `1`\n* In \"Schieber dunkel Ein/Aus\" the halves now switch to the state their label shows; clicking `EIN`\n  switched off before\n* The toggle switch follows the theme of vis-2 and no longer needs the jQuery UI stylesheet; its\n  coloured part grows towards \"on\" instead of being full while the switch is off\n* All widgets offer \"Read only\"\n* The widget palette of vis-2 shows a preview and a short description for every widget\n* Added documentation for every widget (English and German)\n* Added the settings of the widgets in eleven languages\n* The adapter icon is an SVG now\n* Replaced Grunt and Travis CI with GitHub Actions, ESLint, Prettier and the ioBroker release script",
+        "de": "* Alle Widgets wurden als React-Widgets auf Vis-2 portiert, ohne jQuery UI oder iButton-Plugin\n* Alle Bilder sind jetzt SVG und stammen aus einer Quelle, sodass sie scharf sind\n* Die Bezeichnungen der Schalter (`OFF`/`ON`, `AUS`/`EIN`) können geändert werden - sie waren Teil des Bildes\n* Die Schalter bewegen sich beim Umschalten: Regler und Beschriftungen zusammen, wie ein echter\n  Schiebeschalter und die Wippen kippen in der Mittelstellung um\n* Ein boolescher Wert wird wieder als „an“ erkannt, wenn „Wahr“ auf `1` gesetzt ist\n* In „Schieber dunkel Ein/Aus“ wechseln die Hälften nun in den Zustand ihres Labels.\n  vorher abgeschaltet\n* Der Schalter folgt dem Thema Vis-2 und benötigt kein jQuery UI Stylesheet mehr;\n  Der farbige Teil wird bei ausgeschaltetem Schalter nicht voll\n* Alle Widgets bieten „Nur lesen“\n* Die Widget-Palette von Vis-2 zeigt Vorschau und Kurzbeschreibung\n* Dokumentation für jedes Widget hinzugefügt (Englisch und Deutsch)\n* Widget-Einstellungen in elf Sprachen hinzugefügt\n* Adaptersymbol ist jetzt SVG\n* Ersetzte Grunt und Travis CI durch GitHub Actions, ESLint, Prettier und das ioBroker Release Script",
+        "ru": "* Все виджеты были перенесены на vis-2 как виджеты React без jQuery, jQuery UI или плагина iButton\n* Все изображения теперь в формате SVG и генерируются из одного источника, поэтому переключатели остаются четкими при любом размере\n* Надписи переключателей (`OFF`/`ON`, `AUS`/`EIN`) можно менять — раньше они были частью изображения\n* Переключатели перемещаются при переключении: ползунки скользят вместе с ручкой и этикетками, как настоящие\n  скользящий переключатель, и коромысла опрокидываются через среднее положение\n* Логическое состояние снова распознается как «включено», если для параметра «True value» по умолчанию оставлено значение `1`\n* В режиме «Schieber dunkel Ein/Aus» таймы теперь переключаются в состояние, отображаемое на этикетке; при нажатии кнопки «EIN»\n  выключен ранее\n* Тумблер повторяет тему vis-2 и больше не нуждается в таблице стилей пользовательского интерфейса jQuery;\n  цветная часть при выключенном переключателе увеличивается в сторону «включено», а не заполняется\n* Все виджеты предлагают «Только чтение»\n* Палитра виджетов vis-2 показывает предварительный просмотр и краткое описание каждого виджета\n* Добавлена документация для каждого виджета (на английском и немецком языках)\n* Добавлены настройки виджетов на одиннадцати языках\n* Значок адаптера теперь в формате SVG\n* Заменены Grunt и Travis CI на GitHub Actions, ESLint, Prettier и сценарий релиза IOBroker",
+        "pt": "* Todos os widgets foram portados para o vis-2 como React, sem jQuery, JQuery UI ou iButton\n* Todas as imagens agora são SVG e geradas de uma fonte, então as opções ficam nítidas\n* Os rótulos dos switches (`OFF`/`ON`, `AUS`/`EIN`) podem ser mudados - eram parte da imagem\n* Os botões se movem quando trocam: os controles deslizam juntos, como se fossem reais\n  interruptor deslizante e os balancins tombam na posição central\n* Um estado booleano volta a ser “ligado” quando o valor real é deixado no padrão `1`\n* Em “Schieber dunkel Ein/Aus”, as metades agora mudam para o estado no rótulo; clique em `EIN`\n  desligado antes\n* A chave segue o tema do vis-2 e não precisa mais da folha de estilo jQuery UI; é\n  a parte colorida fica “ligada” em vez de ficar cheia com o botão desligado\n* Todos os widgets são “Só de leitura”\n* A paleta de widgets do vis-2 mostra uma prévia e uma breve descrição de cada widget\n* Adição de documentação de cada widget (inglês e alemão)\n* Adicionou os ajustes dos widgets em onze idiomas\n* O ícone do adaptador é SVG\n* Substituiu Grunt e Travis CI por GitHub Actions, ESLint, Prettier e o script IOBroker",
+        "nl": "* Alle widgets zijn overgezet naar vis-2 als React-widgets, zonder jQuery, jQuery UI of de iButton-plug-in\n* Alle afbeeldingen zijn nu SVG en worden gegenereerd op basis van één bron, zodat de schakelaars op elk formaat scherp blijven\n* De labels van de schakelaars (`OFF`/`ON`, `AUS`/`EIN`) kunnen worden gewijzigd - ze maakten vroeger deel uit van de afbeelding\n* De schakelaars bewegen wanneer ze schakelen: de schuifregelaars schuiven naar voren met de knop en de labels tegen elkaar, zoals in een echte\n  schuifschakelaar, en de tuimelaars kantelen in hun middenpositie\n* Een booleaanse toestand wordt weer als „aan” herkend wanneer „True value” de standaardwaarde `1` is\n* In „Schieber dunkel Ein/Aus” schakelen de helften nu over naar de staat die op het etiket staat; door op `EIN` te klikken\n  eerder uitgeschakeld\n* De tuimelschakelaar volgt het thema vis-2 en heeft niet langer het jQuery UI-stylesheet nodig; het\n  Het gekleurde gedeelte groeit naar „aan” in plaats van dat het vol is als de schakelaar uit staat\n* Alle widgets bieden „Alleen lezen”\n* Het widgetpalet van vis-2 toont een voorbeeld en een korte beschrijving voor elke widget\n* Documentatie toegevoegd voor elke widget (Engels en Duits)\n* De instellingen van de widgets in elf talen toegevoegd\n* Het adapterpictogram is nu een SVG\n* Grunt en Travis CI vervangen door GitHub Actions, ESLint, Prettier en het IOBroker releasescript",
+        "fr": "* Tous les widgets ont été portés sur Vis-2 en tant que React, sans jQuery, jQuery UI ou le plug-in iButton\n* Toutes les images sont désormais en SVG et générées à partir d'une seule source.\n* Le libellé des boutons (`OFF`/`ON`, `AUS`/`EIN`) peut être modifié. Ils faisaient partie de l'image\n* Les interrupteurs bougent : les curseurs glissent avec le bouton et les étiquettes, comme un vrai\n  interrupteur coulissant, et les bascules basculent au milieu\n* Un état booléen redevient « activé » si « True value » est laissé à « 1 » par défaut\n* Dans « Schieber Dunkel Ein/Aus », les moitiés passent à l'état indiqué sur leur étiquette : « EIN »\n  éteinte avant\n* Le commutateur suit le thème de Vis-2 et n'a plus besoin de la feuille de style de l'interface jQuery ;\n  la partie colorée passe à « allumé » au lieu d'être pleine lorsque l'interrupteur est éteint\n* Tous les widgets sont en « Lecture seule »\n* La palette de widgets de Vis-2 affiche un aperçu et une brève description de chaque widget\n* Documentation ajoutée pour chaque widget (anglais et allemand)\n* Ajout des paramètres des widgets en onze langues\n* L'icône de l'adaptateur est SVG\n* Grunt et Travis CI ont été remplacés par GitHub Actions, ESLint, Prettier et le script de sortie d'IObroker",
+        "it": "* Tutti i widget sono stati portati su vis-2 come React, senza jQuery, jQuery UI o iButton\n* Tutte le immagini sono SVG e sono generate da un'unica fonte, nitidi a qualsiasi dimensione\n* Le etichette degli switch (OFF`/`ON`, `AUS`/`EIN`) sono cambiabili, facevano parte dell'immagine\n* Gli interruttori si muovono: i cursori si uniscono con manopola ed etichette, come un vero\n  interruttore scorrevole e i bilancieri si ribaltano al centro\n* Uno stato booleano è di nuovo «on» se «True value» è impostato su `1`\n* In «Schieber dunkel Ein/Aus» le metà ora passano allo stato indicato; cliccando su `EIN`\n  spento prima\n* Il pulsante segue il tema di vis-2 e non richiede più il foglio di stile jQuery UI; è\n  la parte colorata si accende invece di essere piena con l'interruttore spento\n* Tutti i widget sono «Sola lettura»\n* La palette di vis-2 mostra un'anteprima e una breve descrizione di ogni widget\n* Documenti aggiunti per ogni widget (inglese e tedesco)\n* Aggiunte le impostazioni dei widget in 11 lingue\n* L'icona adattatore ora è SVG\n* Ha sostituito Grunt e Travis CI con GitHub Actions, ESLint, Prettier e IOBroker",
+        "es": "* Todos los widgets se portaron a vis-2 como widgets de React, sin jQuery, jQuery UI ni el plugin iButton\n* Ahora todas las imágenes son SVG y se generan a partir de una fuente, por lo que es nítido en cualquier tamaño\n* Las etiquetas de los conmutadores (OFF`/ON`, `AUS`/`EIN`) se pueden cambiar; antes formaban parte de la imagen\n* Los interruptores se mueven al cambiar: los controles deslizantes se deslizan con el mando y las etiquetas juntas, como un\n  interruptor deslizante, y los balancines se inclinan por su posición media\n* Un estado booleano vuelve a reconocerse como «activado» cuando se deja «Valor real» por defecto de 1\n* En «Schieber dunkel Ein/Aus», las mitades pasan al estado que muestra su sello y hacen clic en «EIN»\n  se apagó antes\n* El conmutador sigue el tema de vis-2 y ya no necesita la hoja de estilos de la interfaz de usuario de jQuery, es\n  la parte coloreada crece hacia «encendida» en lugar de llenarse con el interruptor apagado\n* Todos los widgets son de solo lectura\n* La paleta de widgets de vis-2 muestra una vista previa y una breve descripción de cada widget\n* Se añadió documentación para cada widget (inglés y alemán)\n* Se han añadido los ajustes de los widgets en once idiomas\n* El icono adaptador ahora es SVG\n* Sustituyó Grunt y Travis CI por GitHub Actions, ESLint, Prettier y el guion de lanzamiento de IOBroker",
+        "pl": "* Wszystkie widżety zostały przeniesione do vis-2 jako widżety React, bez jQuery, jQuery UI lub wtyczki iButton\n* Wszystkie obrazy są teraz SVG i są generowane z jednego źródła, więc przełączniki pozostają ostre w dowolnym rozmiarze\n* Etykiety przełączników (`OFF`/`ON`, `AUS`/`EIN`) mogą być zmieniane - kiedyś stanowiły one część obrazu\n* Przełączniki poruszają się, gdy się przełączają: suwaki przesuwają się z pokrętłem i etykietami razem, jak prawdziwe\n  przesuwny przełącznik, a rockery przewracają się przez swoją środkową pozycję\n* Stan logiczny jest ponownie rozpoznawany jako „włączony”, gdy wartość „True” jest pozostawiona jako domyślna „1”\n* W „Schieber dunkel Ein/Aus” połówki przechodzą teraz do stanu widocznego na etykiecie; klikając `EIN`\n  wyłączony wcześniej\n* Przełącznik podąża za motywem vis-2 i nie potrzebuje już arkusza stylów jQuery UI; jego\n  kolorowa część rośnie w kierunku „włączenia” zamiast być pełna, gdy przełącznik jest wyłączony\n* Wszystkie widżety oferują „Tylko do odczytu”\n* Paleta widżetów vis-2 pokazuje podgląd i krótki opis każdego widżetu\n* Dodano dokumentację dla każdego widżetu (angielski i niemiecki)\n* Dodano ustawienia widżetów w jedenastu językach\n* Ikona adaptera jest teraz SVG\n* Zastąpił Grunt i Travisa CI za pomocą GitHub Actions, eSlint, Prettier i skryptu wydania ioBroker",
+        "uk": "* Всі віджети були перенесені на vis-2 як віджети React, без jQuery, JQuery UI або плагіна iButton\n* Усі зображення зараз є SVG і генеруються з одного джерела, тому перемикачі залишаються чіткими в будь-якому розмірі\n* Мітки перемикачів (`OFF`/`ON`, `AUS`/`EIN`) можуть бути змінені - вони раніше були частиною зображення\n* Перемикачі рухаються, коли вони перемикаються: повзунки ковзають ручкою та етикетками разом, як справжні\n  розсувний перемикач, і рокери перекидаються через середнє положення\n* Булевий стан знову розпізнається як «увімкнено», коли «True value» залишається за замовчуванням `1`\n* У «Schieber dunkel Ein/Aus» половинки тепер переходять у стан, який показує їх мітка; натискаючи `EIN`\n  вимкнено раніше\n* Тумблер відповідає темі vis-2 і більше не потребує таблиці стилів jQuery UI; його\n  кольорова частина зростає до «увімкненого» замість того, щоб бути заповненою, коли вимикач вимкнений\n* Всі віджети пропонують «Тільки для читання»\n* Палітра віджетів vis-2 показує попередній перегляд і короткий опис для кожного віджета\n* Додана документація для кожного віджета (англійська та німецька)\n* Додані налаштування віджетів на одинадцяти мовах\n* Піктограма адаптера тепер є SVG\n* Замінено Грунта та Тревіса CI на дії GitHub, ESLint, Prettier та скрипт випуску IObroker",
+        "zh-cn": "* 所有小部件都作为 React 控件移植到 vis-2，没有 jQuery、jQuery UI 或 iButton 插件\n* 现在所有图像都是 SVG，并且由一个来源生成，因此开关在任何尺寸下都能保持清晰\n* 开关的标签（`OFF`/`ON`、`AUS`/`EIN`）可以更改——它们曾经是图像的一部分\n* 开关在切换时会移动：滑块与旋钮和标签一起滑动，就像真实的一样\n  滑动开关，摇杆会从中间位置翻倒\n* 当 “真值” 保持默认值 `1` 时，布尔状态再次被识别为 “开启”\n* 在 “Schieber dunkel Ein/Aus” 中，两半现在切换到标签显示的状态；点击 `EIN`\n  之前关掉了\n* 拨动开关遵循 vis-2 的主题，不再需要 jQuery UI 样式表；它的\n  当开关关闭时，彩色部分会变成 “开启” 而不是变满\n* 所有小工具都提供 “只读”\n* vis-2 的控件面板显示了每个控件的预览和简短描述\n* 为每个小部件添加了文档（英语和德语）\n* 添加了十一种语言的小部件设置\n* 适配器图标现在是 SVG\n* 用 GitHub Actions、ESLint、Prettier 和 IOBroker 发布脚本取代了 Grunt 和 Travis CI"
+      },
+      "1.1.0": {
+        "en": "Enhance handling of boolean and textual values for on/off",
+        "de": "Behandlung von Boolean und Zeichenketten als Werte für Ein/Aus verbessert",
+        "ru": "Улучшена обработка логических и текстовых значений для вкл/выкл",
+        "pt": "Melhorar o tratamento de valores booleanos e textuais para ligar/desligar",
+        "nl": "Verbeterde verwerking van booleaanse en tekstuele waarden voor aan/uit",
+        "fr": "Amélioration de la gestion des valeurs booléennes et textuelles pour marche/arrêt",
+        "it": "Migliorata la gestione dei valori booleani e testuali per on/off",
+        "es": "Mejorado el manejo de valores booleanos y textuales para encendido/apagado",
+        "pl": "Ulepszona obsługa wartości logicznych i tekstowych dla wł./wył.",
+        "uk": "Покращено обробку логічних та текстових значень для увімк./вимк.",
+        "zh-cn": "增强了开/关的布尔值和文本值处理"
+      },
+      "1.0.0": {
+        "en": "fix button Giva Labs iButton (other widgets did not work)",
+        "de": "Giva Labs iButton repariert (andere Widgets funktionierten nicht)",
+        "ru": "Исправлена кнопка Giva Labs iButton (другие виджеты не работали)",
+        "pt": "corrigir botão Giva Labs iButton (outros widgets não funcionavam)",
+        "nl": "knop Giva Labs iButton gerepareerd (andere widgets werkten niet)",
+        "fr": "correction du bouton Giva Labs iButton (les autres widgets ne fonctionnaient pas)",
+        "it": "corretto il pulsante Giva Labs iButton (gli altri widget non funzionavano)",
+        "es": "corregido el botón Giva Labs iButton (otros widgets no funcionaban)",
+        "pl": "naprawiono przycisk Giva Labs iButton (inne widżety nie działały)",
+        "uk": "виправлено кнопку Giva Labs iButton (інші віджети не працювали)",
+        "zh-cn": "修复 Giva Labs iButton 按钮（其他小部件无法工作）"
+      }
     },
-    "native": {},
-    "instanceObjects": []
+    "titleLang": {
+      "en": "Fancy switches",
+      "de": "Schicke Schalter",
+      "ru": "Красивые переключатели",
+      "pt": "Interruptores elegantes",
+      "nl": "Chique schakelaars",
+      "fr": "Interrupteurs élégants",
+      "it": "Interruttori eleganti",
+      "es": "Interruptores elegantes",
+      "pl": "Eleganckie przełączniki",
+      "uk": "Гарні перемикачі",
+      "zh-cn": "精美开关"
+    },
+    "desc": {
+      "en": "Switch and rocker widgets for ioBroker.vis",
+      "de": "Schalter- und Wippe-Widgets für ioBroker.vis",
+      "ru": "Переключатели и клавишные выключатели для ioBroker.vis",
+      "pt": "Widgets de interruptor e basculante para ioBroker.vis",
+      "nl": "Schakelaar- en wipschakelaar-widgets voor ioBroker.vis",
+      "fr": "Widgets interrupteur et bascule pour ioBroker.vis",
+      "it": "Widget interruttore e bilanciere per ioBroker.vis",
+      "es": "Widgets de interruptor y basculante para ioBroker.vis",
+      "pl": "Widżety przełączników i klawiszy dla ioBroker.vis",
+      "uk": "Віджети вимикачів та клавіш для ioBroker.vis",
+      "zh-cn": "用于 ioBroker.vis 的开关和跷板小部件"
+    },
+    "platform": "Javascript/Node.js",
+    "loglevel": "info",
+    "icon": "fancyswitch.svg",
+    "enabled": true,
+    "mode": "none",
+    "extIcon": "https://raw.githubusercontent.com/ioBroker/ioBroker.vis-fancyswitch/master/admin/fancyswitch.svg",
+    "keywords": [
+      "fancyswitch",
+      "vis",
+      "vis-2",
+      "GUI",
+      "graphical",
+      "scada"
+    ],
+    "readme": "https://github.com/ioBroker/ioBroker.vis-fancyswitch/blob/master/README.md",
+    "authors": [
+      "bluefox <dogafox@gmail.com>"
+    ],
+    "onlyWWW": true,
+    "singleton": true,
+    "type": "visualization-widgets",
+    "restartAdapters": [
+      "vis",
+      "vis-2"
+    ],
+    "adminUI": {
+      "config": "none"
+    },
+    "tier": 3,
+    "licenseInformation": {
+      "type": "free",
+      "license": "Apache-2.0"
+    },
+    "messages": [
+      {
+        "condition": {
+          "operand": "and",
+          "rules": [
+            "!vis",
+            "!vis-2"
+          ]
+        },
+        "title": {
+          "en": "No vis adapter found",
+          "de": "Kein vis-Adapter gefunden",
+          "ru": "Адаптер vis не найден",
+          "pt": "Nenhum adaptador vis encontrado",
+          "nl": "Geen vis-adapter gevonden",
+          "fr": "Aucun adaptateur vis trouvé",
+          "it": "Nessun adattatore vis trovato",
+          "es": "No se encontró ningún adaptador vis",
+          "pl": "Nie znaleziono adaptera vis",
+          "uk": "Адаптер vis не знайдено",
+          "zh-cn": "找不到vis适配器"
+        },
+        "text": {
+          "en": "This adapter requires the vis or vis-2 adapter to be installed and running. Install it, if you want to use this widgets.",
+          "de": "Dieser Adapter benötigt den vis- oder vis-2-Adapter, der installiert und ausgeführt wird. Installieren Sie es, wenn Sie diese Widgets verwenden möchten.",
+          "ru": "Этот адаптер требует установки и запуска адаптера vis или vis-2. Установите его, если хотите использовать эти виджеты.",
+          "pt": "Este adaptador requer que o adaptador vis ou vis-2 seja instalado e executado. Instale-o, se quiser usar esses widgets.",
+          "nl": "Deze adapter vereist dat de vis- of vis-2-adapter is geïnstalleerd en wordt uitgevoerd. Installeer het als u deze widgets wilt gebruiken.",
+          "fr": "Cet adaptateur nécessite que l'adaptateur vis ou vis-2 soit installé et en cours d'exécution. Installez-le si vous souhaitez utiliser ces widgets.",
+          "it": "Questo adattatore richiede che l'adattatore vis o vis-2 sia installato ed in esecuzione. Installalo se vuoi utilizzare questi widget.",
+          "es": "Este adaptador requiere que el adaptador vis o vis-2 esté instalado y en funcionamiento. Instálalo si quieres usar estos widgets.",
+          "pl": "Ten adapter wymaga zainstalowania i uruchomienia adaptera vis lub vis-2. Zainstaluj go, jeśli chcesz używać tych widżetów.",
+          "uk": "Цей адаптер потребує встановлення та запуску адаптера vis або vis-2. Встановіть його, якщо хочете використовувати ці віджети.",
+          "zh-cn": "此适配器需要安装和运行vis或vis-2适配器。如果要使用这些小部件，请安装它。"
+        },
+        "level": "info",
+        "buttons": [
+          "ok",
+          "cancel"
+        ]
+      },
+      {
+        "condition": {
+          "operand": "and",
+          "rules": [
+            "vis-2<2.12.8"
+          ]
+        },
+        "title": {
+          "en": "vis-2 is too old",
+          "de": "vis-2 ist zu alt",
+          "ru": "vis-2 слишком старый",
+          "pt": "vis-2 é demasiado antigo",
+          "nl": "vis-2 is te oud",
+          "fr": "vis-2 est trop ancien",
+          "it": "vis-2 è troppo vecchio",
+          "es": "vis-2 es demasiado antiguo",
+          "pl": "vis-2 jest zbyt stary",
+          "uk": "vis-2 застарий",
+          "zh-cn": "vis-2 版本过旧"
+        },
+        "text": {
+          "en": "The React widgets require vis-2 2.12.8 or newer. With an older vis-2 the widgets of vis-1 are used.",
+          "de": "Die React-Widgets benötigen vis-2 2.12.8 oder neuer. Mit einem älteren vis-2 werden die Widgets von vis-1 verwendet.",
+          "ru": "React-виджеты требуют vis-2 2.12.8 или новее. Со старым vis-2 используются виджеты vis-1.",
+          "pt": "Os widgets React requerem vis-2 2.12.8 ou mais recente. Com um vis-2 mais antigo são usados os widgets do vis-1.",
+          "nl": "De React-widgets vereisen vis-2 2.12.8 of nieuwer. Met een oudere vis-2 worden de vis-1-widgets gebruikt.",
+          "fr": "Les widgets React nécessitent vis-2 2.12.8 ou plus récent. Avec un vis-2 plus ancien, les widgets de vis-1 sont utilisés.",
+          "it": "I widget React richiedono vis-2 2.12.8 o successivo. Con un vis-2 più vecchio vengono usati i widget di vis-1.",
+          "es": "Los widgets de React requieren vis-2 2.12.8 o superior. Con un vis-2 más antiguo se usan los widgets de vis-1.",
+          "pl": "Widgety React wymagają vis-2 2.12.8 lub nowszego. Ze starszym vis-2 używane są widgety vis-1.",
+          "uk": "React-віджети потребують vis-2 2.12.8 або новіше. Зі старішим vis-2 використовуються віджети vis-1.",
+          "zh-cn": "React 小部件需要 vis-2 2.12.8 或更高版本。使用较旧的 vis-2 时将使用 vis-1 的小部件。"
+        },
+        "level": "warn",
+        "buttons": [
+          "ok"
+        ]
+      }
+    ],
+    "visWidgets": {
+      "visFancySwitch": {
+        "i18n": "component",
+        "name": "visFancySwitch",
+        "url": "vis-2-widgets-fancyswitch/customWidgets.js",
+        "bundlerType": "module",
+        "components": [
+          "FancySwitch1",
+          "FancySwitch2",
+          "FancyDarkAnAus",
+          "FancyDarkAnAusRev",
+          "FancyDarkAnAusWippe",
+          "FancyGivaIButton",
+          "FancyToggleswitch"
+        ]
+      }
+    }
+  },
+  "native": {},
+  "instanceObjects": []
 }
